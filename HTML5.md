@@ -1,4 +1,3 @@
-<p>
 [https://www.w3schools.com/html/](https://www.w3schools.com/html/)
 <head> <h1> <p> Just a format of orgnizing things.
 
@@ -25,5 +24,5 @@ Ordered List (ol) list + number 123
 </ol> 
 
 **Attribute**
-1. Title could be in <head> or <p>
-</p>
+<hr>Just a separate line
+
